@@ -1,6 +1,6 @@
 # Welcome To Orion
 
-## Welcome To OrionIDE! We Support 35 Programming Languages, Here They Are:
+## Welcome To OrionIDE! We Support 30+ Programming Languages, Here They Are:
 
 [Java](https://editor.orionide.cf/java.html)
 [Python (w/ Turtle Graphics)](https://editor.orionide.cf/pythonturtle.html)
