@@ -1,0 +1,1 @@
+[© 2022 OrionIDE, LavaCraftBedrock. All rights reserved. Your use is subject to our ](https://editor.orionide.cf/discover.html)[terms of service, ](https://www.orionide.cf/terms)[privacy policy ](https://www.orionide.cf/privacy)[and ](https://editor.orionide.cf/discover.html)[acceptable use policy.](https://www.orionide.cf/aup)
